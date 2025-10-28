@@ -31,4 +31,6 @@
 * [Figma]()
 * [Documentacion](https://github.com/T4C30/OpenTrackBank.wiki.git)
 
-### 
+### 1.7 Licencia y avisos legales
+
+* [Licencia Apache 2.0](https://github.com/T4C30/OpenTrackBank/blob/main/LICENSE)
