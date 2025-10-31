@@ -65,8 +65,8 @@ Ninguna
 1. BankTrack
 
 ### 3.4 Participación en ODS (mapa ODS ↔ funcionalidad/impacto)
-[ODS-8](https://www.pactomundial.org/ods/8-trabajo-decente-y-crecimiento-economico/) ->
-[ODS-10](https://www.pactomundial.org/ods/10-reduccion-de-las-desigualdades/) ->
+* [ODS-8](https://www.pactomundial.org/ods/8-trabajo-decente-y-crecimiento-economico/) ->
+* [ODS-10](https://www.pactomundial.org/ods/10-reduccion-de-las-desigualdades/) ->
 
 ## Historias de usuario
 ### 4.1 Convenciones de numeración y formato (p. ej., HU-001, HU-002…)
@@ -108,5 +108,3 @@ Ninguna
 ### 8.3.2 KPIs iniciales (aceptación HU, defectos, lead time)​
 ### 8.3.3 Enlaces y referencia de artefactos (repo, tablero, ADR, NFR)​
 ### 8.3.4 Changelog de E1 (tabla de cambios relevantes)
-
-
