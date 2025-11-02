@@ -36,14 +36,14 @@ V0.0.0.0
 
 ## 2. Resumen ejecutivo
 ### 2.1 Problema/oportunidad
-Las persona comunmente suelen tener contratado una o varias cuentas bancarias, o tenerlas asociadas por algun familiar.
+Las persona comunmente suelen tener contratado una o varias cuentas bancarias, o tenerlas asociadas por algun familiar. En el contexto actual, las pequeñas y medianas empresas (PYMEs) enfrentan dificultades para gestionar sus recursos humanos de forma eficiente, especialmente en tareas como el seguimiento de horarios, evaluaciones, formación, y cumplimiento normativo. Muchas de ellas aún usan hojas de cálculo o sistemas manuales, lo que genera errores, falta de escalabilidad y pérdida de tiempo.
 
 ### 2.2 Propuesta de solución
-Una aplicacion multiplataforma que permita la conexion y gestion de cuentas bancarias personales o familiares. Destinado a toda aquellas personas con cuentas bancarias personales, entrando a mayores de edad segun el país (18 en españa); y familiares, como padres con cuentas bancarias de hijos y por hijos o allegados que gestionen cuentas con personas con dificultades para manejar dispositivos digitales o tecnologías.
+Una aplicacion multiplataforma que permita la conexion y gestion de cuentas bancarias personales o familiares. Destinado a toda aquellas personas con cuentas bancarias personales, entrando a mayores de edad segun el país (18 en españa); y familiares, como padres con cuentas bancarias de hijos y por hijos o allegados que gestionen cuentas con personas con dificultades para manejar dispositivos digitales o tecnologías. Proponiendo una aplicación de gestión de recursos humanos, desarrollada en Java o Dart, que permita a las PYMEs centralizar la gestión de empleados, calendarios, evaluaciones, formación, y cumplimiento de normativas laborales, con una interfaz intuitiva y funcionalidades adaptadas a su tamaño y necesidades.
 
 ### 2.3 Objetivo de producto y objetivo de E1
-* Objetivo/valor del producto: Comodidad simplificando el manejo de la cuenta/s.
-* Objetivo de E1: Diseño, prototipado, prototipo y demo de la aplicación.
+* Objetivo/valor del producto: Comodidad simplificando el manejo de la cuenta/s. Crear una plataforma sencilla, escalable y segura para gestionar los recursos humanos en PYMEs.
+* Objetivo de E1: Diseño, prototipado, prototipo y demo de la aplicación. Entregar una demo funcional que permita registrar empleados, asignar tareas, gestionar calendarios y generar informes básicos, con interfaz de usuario intuitiva y estructura de base de datos.
 
 ### 2.4 Alcance de la demo de E1 (qué se muestra y qué no)
 Se mostrara:
@@ -58,18 +58,27 @@ No se mostrara:
 ### 3.1 Beneficios esperados (técnicos, educativos y de uso)
 Es un proyecto noble que busca facilitar una accion cotidiana generando un nuevo estandar e indepencia bancaria y que abarcando a un gran publico aporte un gran beneficio para nuestra sociedad.
 
+La falta de herramientas accesibles y personalizadas para el seguimiento de gastos y presupuestos en entornos domésticos y pequeñas empresas ha generado una brecha significativa en la gestión financiera cotidiana. Muchas personas, especialmente en contextos de baja renta o con necesidades específicas (como estudiantes, jubilados o familias en situación de vulnerabilidad), no cuentan con sistemas intuitivos, fáciles de usar y adaptados a sus necesidades reales.
+
+Este proyecto nace como respuesta a esa necesidad, ofreciendo una aplicación multiplataforma que permite a los usuarios registrar gastos, establecer presupuestos, recibir alertas automáticas y generar informes visuales en tiempo real. La solución se enfoca en la simplicidad, la accesibilidad y la personalización, con un diseño centrado en el usuario y funcionalidades que promueven la conciencia financiera y el control del gasto.
+
+Además, al incorporar funcionalidades como la detección de patrones de gasto, la recomendación de ajustes y la integración con servicios de pago, la aplicación no solo ayuda a gestionar el dinero, sino que también fomenta hábitos financieros saludables y sostenibles, contribuyendo así a la reducción de desigualdades (ODS 10) y al fomento de la economía local (ODS 8).
+
 ### 3.2 Integración con la industria extremeña (sectores, clústeres, casos de uso)
 Ninguna
 
 ### 3.3 Análisis de productos similares (benchmark breve: 3–5 referencias)
-1. [BankTrack](https://banktrack.com/)
+1. [BankTrack](https://banktrack.com/) -> Fintech tecnologica orientada a Pymes
+1. [HRM Systems (Workday, SAP SuccessFactors)] — Soluciones empresariales avanzadas, pero costosas y complejas para PYMEs.
 
 ### 3.4 Participación en ODS (mapa ODS ↔ funcionalidad/impacto)
-* [ODS-8](https://www.pactomundial.org/ods/8-trabajo-decente-y-crecimiento-economico/) ->
-* [ODS-10](https://www.pactomundial.org/ods/10-reduccion-de-las-desigualdades/) ->
+* [ODS-8](https://www.pactomundial.org/ods/8-trabajo-decente-y-crecimiento-economico/) -> La aplicación fomenta el autoempleo, la gestión financiera y el control de gastos, lo que impulsa la independencia económica de los usuarios.
+* [ODS-10](https://www.pactomundial.org/ods/10-reduccion-de-las-desigualdades/) -> Accesibilidad universal, diseño inclusivo, y herramientas para grupos vulnerables (estudiantes, jubilados, familias en situación de riesgo).
+
 
 ## Historias de usuario
 ### 4.1 Convenciones de numeración y formato (p. ej., HU-001, HU-002…)
+(Formato: HU-001, HU-002… | Given/When/Then)
 
 ### 4.2 Ejemplos de historias (3–5) con Criterios de Aceptación (Given/When/Then)
 
@@ -91,13 +100,29 @@ Ninguna
 
 ## 6.​ Requisitos no funcionales (NFR)​
 ### 6.1 Convención de numeración (p. ej., NFR-001, NFR-002…)​
+NFR-001
 
 ### 6.2 Rendimiento y capacidad (latencia, throughput)​
+La carga de la página principal debe tardar menos de 2 segundos.
+La búsqueda de empleados debe responder en menos de 1 segundo.
+El sistema debe manejar al menos 100 usuarios simultáneos sin caerse.
+
 ### 6.3 Seguridad (authZ/authN, cifrado, logs)​
+OAUTH2.0
+Hash encrypt
+
 ### 6.4 Accesibilidad y UX (pautas mínimas)​
+
+
+
 ### 6.5 Calidad del código y mantenibilidad (estándares, lint, pruebas)​
+SonarQube, Junit, ESLint,...
+
 ### 6.6 Observabilidad (logs, métricas)​
+Grafana, Opentelemetry, Prometheus,...
+
 ### 6.7 Verificación de NFR (métricas y cómo medirlas)​
+Test en ejecucion de dichos requisitos no funcionales 
 
 ## 7.​ Prototipo Figma y Anexos​
 ### 7.1 Prototipo navegable (lista de pantallas/flows y estados)​
