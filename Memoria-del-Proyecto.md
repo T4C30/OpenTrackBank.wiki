@@ -69,7 +69,15 @@ Ninguna
 
 ### 3.3 Análisis de productos similares (benchmark breve: 3–5 referencias)
 1. [BankTrack](https://banktrack.com/) -> Fintech tecnologica orientada a Pymes
-1. [HRM Systems (Workday, SAP SuccessFactors)] — Soluciones empresariales avanzadas, pero costosas y complejas para PYMEs.
+
+
+Producto | Qué hace | Puntos fuertes | A considerar
+-- | -- | -- | --
+Banktrack | Plataforma SaaS española para PYMEs (y holdings) que conecta cuentas bancarias, gestiona facturas con IA, crea previsiones de tesorería en tiempo real. (banktrack.com) | Muy adaptada al contexto español (cumplimiento facturación, Verifactu, etc) ; buena visibilidad de caja; integración multibanco. (banktrack.com) | Puede requerir cierto “on-boarding” para activarse bien; si tu empresa trabaja mucho fuera de España o con monedas múltiples quizá haya que ver bien alcance internacional.
+Holded | Software de gestión para PYMEs que incluye módulo de tesorería: conecta bancos, gestiona facturas, pagos/cobros, previsión de liquidez. (holded.com) | Muy buena opción para empresas que quieren una plataforma “todo en uno” (facturación + tesorería + contabilidad) ; interfaz adaptada a usuarios no financieros. | Siendo más generalista quizá las funcionalidades de tesorería estén menos profundas que un software especializado; ver que la parte bancaria/balance esté bien.
+Agicap | Plataforma de tesorería para PYMEs (“cash-flow management”): seguimiento de caja real, previsión, automatización bancaria. (agicap.com) | Muy enfocada en la tesorería pura, lo que la hace buena para empresas que tienen ese foco (liquidez, previsión) ; interfaz ágil. | Quizás menor grado de integración con otros módulos de empresa (facturación, contabilidad) que plataformas más amplias; revisar si cumple normas españolas específicas.
+Cegid Iziago (módulo tesorería) | Solución para PYMEs que incluye módulo de previsión de tesorería, recuperación automática de extractos bancarios, pagos. (Iziago) | Buena opción si ya tienes otras piezas del ecosistema “Cegid” o quieres software más “maduro”; permite gestionar pagos, adeudos, etc. | Posiblemente más rigidez, costes más altos, quizá más pensado para empresas maduras; interfaz y agilidad pueden ser menores que soluciones “nativas fintech”.
+
 
 ### 3.4 Participación en ODS (mapa ODS ↔ funcionalidad/impacto)
 * [ODS-8](https://www.pactomundial.org/ods/8-trabajo-decente-y-crecimiento-economico/) -> La aplicación fomenta el autoempleo, la gestión financiera y el control de gastos, lo que impulsa la independencia económica de los usuarios.
