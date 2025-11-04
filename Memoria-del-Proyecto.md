@@ -90,6 +90,47 @@ Cegid Iziago (módulo tesorería) | Solución para PYMEs que incluye módulo de 
 
 ### 4.2 Ejemplos de historias (3–5) con Criterios de Aceptación (Given/When/Then)
 
+**HU-001: Modificación de tema visual del hub**  
+Given que el usuario está en el menú de ajustes,  
+When selecciona "Tema" y elige "Modo oscuro",  
+Then debe aplicarse inmediatamente el cambio en toda la interfaz.  
+
+Given que el usuario vuelve a "Tema" y elige "Modo claro",  
+When guarda los cambios,  
+Then debe mostrarse un mensaje confirmado de actualización del tema.  
+
+Given que el usuario selecciona un tema no disponible,  
+When intenta aplicarlo,  
+Then debe mostrarse un error indicando que el tema elegido no es válido.
+
+**HU-002: Verificación de estado de conexión con el banco (API)**  
+Given que el usuario está en el menú de ajustes,  
+When selecciona "Estado de la conexión",  
+Then debe mostrar un mensaje indicando si la API está conectada o desconectada.  
+
+Given que el usuario intenta realizar una transacción mientras la API está desconectada,  
+When ingresa a la pantalla de transacciones,  
+Then debe bloquear las operaciones y mostrar un aviso de conexión perdida.  
+
+Given que el usuario recibe una notificación de error en la conexión,  
+When selecciona "Reintentar",  
+Then debe intentar reconectar con la API automáticamente.
+
+**HU-003: Visualización del presupuesto mensual con gráficos**  
+Given que el usuario ha ingresado sus gastos y recibos,  
+When accede a la pantalla de presupuesto,  
+Then debe mostrarse un gráfico resumen (ej.: barras o torta) de los gastos por categoría.  
+
+Given que el usuario filtra el presupuesto por mes,  
+When selecciona "Abril 2025",  
+Then debe mostrar solo los datos correspondientes a ese período en el gráfico.  
+
+Given que el usuario no ha ingresado ningún dato de gasto,  
+When accede a la pantalla de presupuesto,  
+Then debe mostrarse un mensaje indicando que aún no hay información para generar el gráfico.
+
+
+
 ### 4.3 Backlog priorizado (MoSCoW/Kano o similar)
 -​ Must/Should/Could → Imprescindible/Importante/Conveniente
 
