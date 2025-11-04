@@ -46,13 +46,15 @@ Una aplicacion multiplataforma que permita la conexion y gestion de cuentas banc
 * Objetivo de E1: Diseño, prototipado, prototipo y demo de la aplicación. Entregar una demo funcional que permita registrar empleados, asignar tareas, gestionar calendarios y generar informes básicos, con interfaz de usuario intuitiva y estructura de base de datos.
 
 ### 2.4 Alcance de la demo de E1 (qué se muestra y qué no)
-Se mostrara:
+Se mostrara(Incluye):
 * Una interfaz de inicio de sesión
 * Una vista de las cuentas
 * Menú de ajustes
-No se mostrara:
+
+No se mostrara(Excluye):
 * La gestion de fichero JSON que simulara la API
-* El guarda de hashes en bases de datos no relacional o relacional
+* El guardado de hashes en bases de datos no relacional, relacional o fichero
+* Pantalla de transacciones
 
 ## 3. Justificación
 ### 3.1 Beneficios esperados (técnicos, educativos y de uso)
