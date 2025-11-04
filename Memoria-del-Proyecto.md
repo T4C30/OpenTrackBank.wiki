@@ -36,14 +36,14 @@ V0.0.0.0
 
 ## 2. Resumen ejecutivo
 ### 2.1 Problema/oportunidad
-Las persona comunmente suelen tener contratado una o varias cuentas bancarias, o tenerlas asociadas por algun familiar. En el contexto actual, las pequeñas y medianas empresas (PYMEs) enfrentan dificultades para gestionar sus recursos humanos de forma eficiente, especialmente en tareas como el seguimiento de horarios, evaluaciones, formación, y cumplimiento normativo. Muchas de ellas aún usan hojas de cálculo o sistemas manuales, lo que genera errores, falta de escalabilidad y pérdida de tiempo.
+Las persona comunmente suelen tener contratado una o varias cuentas bancarias, o tenerlas asociadas por algun familiar. En el contexto actual, las pequeñas y medianas empresas (PYMEs) enfrentan dificultades para gestionar sus recursos de forma eficiente, especialmente en tareas como el gestion de saldos, costes, u cuentas bancarias. Muchas de ellas aún usan hojas de cálculo o sistemas manuales, lo que genera errores, falta de escalabilidad y pérdida de tiempo.
 
 ### 2.2 Propuesta de solución
-Una aplicacion multiplataforma que permita la conexion y gestion de cuentas bancarias personales o familiares. Destinado a toda aquellas personas con cuentas bancarias personales, entrando a mayores de edad segun el país (18 en españa); y familiares, como padres con cuentas bancarias de hijos y por hijos o allegados que gestionen cuentas con personas con dificultades para manejar dispositivos digitales o tecnologías. Proponiendo una aplicación de gestión de recursos humanos, desarrollada en Java o Dart, que permita a las PYMEs centralizar la gestión de empleados, calendarios, evaluaciones, formación, y cumplimiento de normativas laborales, con una interfaz intuitiva y funcionalidades adaptadas a su tamaño y necesidades.
+Una aplicacion multiplataforma que permita la conexion y gestion de cuentas bancarias personales o familiares. Destinado a toda aquellas personas con cuentas bancarias personales, entrando a mayores de edad segun el país (18 en españa); y familiares, como padres con cuentas bancarias de hijos y por hijos o allegados que gestionen cuentas con personas con dificultades para manejar dispositivos digitales o tecnologías. Proponiendo una aplicación de gestión de recursos , desarrollada en Java, que permita a las PYMEs centralizar la gestión de saldos, costes, u cuentas bancarias, con una interfaz intuitiva y funcionalidades adaptadas a su tamaño y necesidades.
 
 ### 2.3 Objetivo de producto y objetivo de E1
-* Objetivo/valor del producto: Comodidad simplificando el manejo de la cuenta/s. Crear una plataforma sencilla, escalable y segura para gestionar los recursos humanos en PYMEs.
-* Objetivo de E1: Diseño, prototipado, prototipo y demo de la aplicación. Entregar una demo funcional que permita registrar empleados, asignar tareas, gestionar calendarios y generar informes básicos, con interfaz de usuario intuitiva y estructura de base de datos.
+* Objetivo/valor del producto: Comodidad simplificando el manejo de la cuenta/s. Crear una plataforma sencilla, escalable y segura para gestionar los recursos en PYMEs.
+* Objetivo de E1: Diseño, prototipado, prototipo y demo de la aplicación. Entregar una demo funcional que permita registrar cuentas, asignar etiquetas, gestionar presupuestos y generar informes básicos en CSV, DOCX y EXCEL, con interfaz de usuario intuitiva y estructura de base de datos.
 
 ### 2.4 Alcance de la demo de E1 (qué se muestra y qué no)
 Se mostrara(Incluye):
