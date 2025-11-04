@@ -67,10 +67,10 @@ Este proyecto nace como respuesta a esa necesidad, ofreciendo una aplicación mu
 Además, al incorporar funcionalidades como la detección de patrones de gasto, la recomendación de ajustes y la integración con servicios de pago, la aplicación no solo ayuda a gestionar el dinero, sino que también fomenta hábitos financieros saludables y sostenibles, contribuyendo así a la reducción de desigualdades (ODS 10) y al fomento de la economía local (ODS 8).
 
 ### 3.2 Integración con la industria extremeña (sectores, clústeres, casos de uso)
-Ninguna
+Pequeñas pymes que necesiten gestionar gastos e ingresos mensuales y anuales
 
 ### 3.3 Análisis de productos similares (benchmark breve: 3–5 referencias)
-1. [BankTrack](https://banktrack.com/) -> Fintech tecnologica orientada a Pymes
+1. [BankTrack](https://banktrack.com/)
 
 
 Producto | Qué hace | Puntos fuertes | A considerar
