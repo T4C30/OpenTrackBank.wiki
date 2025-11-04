@@ -28,7 +28,7 @@ V0.0.0.0
 * [Repositorio Github](https://github.com/T4C30/OpenTrackBank)
 * [Tablero](https://trello.com/b/RRA34lGF/pidam2b-taulyd-opentrackbank)
 * [Figma]()
-* [Documentacion](https://github.com/T4C30/OpenTrackBank.wiki.git)
+* [Documentacion](https://github.com/T4C30/OpenTrackBank/wiki/Memoria-del-Proyecto)
 
 ### 1.7 Licencia y avisos legales
 
@@ -71,6 +71,9 @@ Pequeñas pymes que necesiten gestionar gastos e ingresos mensuales y anuales
 
 ### 3.3 Análisis de productos similares (benchmark breve: 3–5 referencias)
 1. [BankTrack](https://banktrack.com/)
+1. [Holded](https://www.holded.com/es)
+1. [Agicap](https://agicap.com/es/)
+1. [Iziago](https://www.iziago.com/es/)
 
 
 Producto | Qué hace | Puntos fuertes | A considerar
