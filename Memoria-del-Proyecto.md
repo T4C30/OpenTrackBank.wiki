@@ -139,6 +139,10 @@ Then debe mostrarse un mensaje indicando que aún no hay información para gener
 ### 4.3 Backlog priorizado (MoSCoW/Kano o similar)
 -​ Must/Should/Could → Imprescindible/Importante/Conveniente
 
+**HU-001: Modificación de tema visual del hub** -> Conveniente
+**HU-002: Verificación de estado de conexión con el banco (API)** -> Imprescindible
+**HU-003: Visualización del presupuesto mensual con gráficos**  -> Importante
+
 ### 4.4 Trazabilidad HU ↔ CA ↔ Pruebas ↔ Figma​
 
 ## 5. Arquitectura
