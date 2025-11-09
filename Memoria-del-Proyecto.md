@@ -89,7 +89,7 @@ Cegid Iziago (módulo tesorería) | Solución para PYMEs que incluye módulo de 
 * [ODS-10](https://www.pactomundial.org/ods/10-reduccion-de-las-desigualdades/) -> Accesibilidad universal, diseño inclusivo, y herramientas para grupos vulnerables (estudiantes, jubilados, familias en situación de riesgo).
 
 
-## Historias de usuario
+## 4. Historias de usuario
 ### 4.1 Convenciones de numeración y formato (p. ej., HU-001, HU-002…)
 (Formato: HU-001, HU-002… | Given/When/Then)
 
@@ -149,38 +149,116 @@ Then debe mostrarse un mensaje indicando que aún no hay información para gener
 ### 5.1. Diagrama (C1/C2: contexto y contenedores)
 
 ### 5.2 Decisiones de arquitectura (ADR) y numeración (p. ej., ADR-001, ADR-002)​
-1. ADR-001: Título (contexto, decisión, alternativas, consecuencias)​
-2. ADR-002: Título (… )​
+1. ADR-001: Selección del protocolo de autenticación
+    - Contexto: Necesidad de seguridad en la gestión de cuentas bancarias.
+    - Decisión: Implementar OAuth 2.0 con PKCE para autenticación segura.
+    - Alternativas descartadas:
+        - Autenticación por contraseña tradicional (riesgo de phishing).
+        - SMS-based 2FA (dependencia de redes móviles y latencia).
+    - Consecuencias: Mejora en la seguridad, pero requerimiento de integración con proveedores de OAuth (ej.: Google, Apple).
+    - Fecha/Estado: Aprobada el 15/09/2025 – En desarrollo.
+2. ADR-002: Selección de API para conexión bancaria
+    - Contexto: Necesidad de conectar con múltiples entidades bancarias.
+    - Decisión: Usar una API estándar RESTful con soporte para Open Banking (PSD2).
+    - Alternativas descartadas:
+        - Integración directa por FTP/SFTP (menos escalable y seguro).
+        - Uso de Webhooks personalizados (complejidad en gestión de eventos).
+    - Consecuencias: Mayor compatibilidad con bancos europeos, pero dependencia de cumplimiento normativo.
+    - Fecha/Estado: Aprobada el 20/09/2025 – En revisión técnica.
 
 ### 5.3. Integraciones, datos y dependencias
-​
+- Integraciones externas
+    1. API de banca abierta (Open Banking):
+        - Conexión a entidades bancarias mediante protocolos estándar como PSD2 (Reglamento Europeo).
+        - Ejemplo: API RESTful para obtener saldos, transacciones y estados de cuenta.
+    2. Servicios de autenticación:
+        - OAuth 2.0 con PKCE para integración con proveedores como Google, Apple o Microsoft.
+        - Soporte para passkey/autenticación biométrica (FIDO2).
+    3. Exportación de datos a formatos estándar:
+        - Librerías para generar archivos PDF, Excel (.xlsx), CSV y DOCX.
+    4. Servicios de almacenamiento en la nube (opcional):
+        - Integración con AWS S3, Azure Blob Storage o Google Cloud Storage para respaldos de datos críticos.
+    5. Dependencias de terceros:
+        - Frameworks de UI.
+        - Servicios de análisis de transacciones.
+- Datos y dependencias internas
+    1. Almacenamiento local:
+        - Base de datos relacional (ej.: PostgreSQL) para usuarios, configuraciones (tema, idioma), y metadatos de cuentas o local mediante SQLite para dispositivos móviles.
+        - Uso de JSON simulado en la demo (como se menciona en el alcance de E1).
+    2. Datos de transacciones:
+        - Recuperados desde APIs bancarias y almacenados temporalmente para visualización y análisis local.
+    3. Dependencias tecnológicas clave:
+        - Lenguajes: Java.
+        - Herramientas: Figma (diseño), GitHub/GitLab (control de versiones), Docker (contenedores).​
+
 ### 5.4. Riesgos técnicos y mitigación​
+Riesgo 1: Cambios en las APIs bancarias o normativas legales
+- Impacto: Incompatibilidad con el sistema al actualizar protocolos de Open Banking.
+- Mitigación:
+    - Usar versiones compatibles de las APIs y mantener actualizaciones regulares.
+    - Implementar mecanismos de fallback (ej.: notificación al usuario si una API falla).
+Riesgo 2: Seguridad en la gestión de datos sensibles
+- Impacto: Exposición de credenciales o transacciones por fallos de autenticación/criptografía.
+- Mitigación:
+    - Encriptar datos en tránsito (TLS 1.3) y en reposo (AES-256).
+    - Validar estrictamente las autorizaciones (RBAC) y realizar auditorías de seguridad periódicas.
+Riesgo 3: Rendimiento bajo carga alta
+- Impacto: Latencia excesiva al cargar transacciones o generar reportes.
+- Mitigación:
+    - Implementar caché en memoria (Redis) para datos frecuentes (ej.: saldos).
+    - Usar escalabilidad horizontal en el backend (microservicios + Kubernetes).
+Riesgo 4: Dependencia de terceros obsoletas
+- Impacto: Fallo en librerías críticas (ej.: OAuth, exportación a Excel).
+- Mitigación:
+    - Monitorear actualizaciones de dependencias (ej.: Dependabot en GitHub).
+    - Mantener código compatible con múltiples versiones de bibliotecas.
+Riesgo 5: Diferencias de rendimiento entre JavaFX (escritorio) y Android SDK (móvil).
+- Impacto: La app no funciona enficienteme en las versiones de escritorio y móvil.
+- Mitigación:
+    - Optimización del código para cada plataforma y pruebas en dispositivos reales.
+Riesgo 6: Complejidad al compartir lógica de negocio entre desktop y móvil debido a diferencias en APIs nativas.
+- Impacto: Lógica compleja o spaguetti.
+- Mitigación:
+    - Modularización del código con capas compartidas (ej.: JavaBeans) y adaptadores específicos por plataforma.
+Riesgo 7: Vulnerabilidades de seguridad en bibliotecas Java.
+- Impacto: Datos sensibles expuestos a atacantes.
+- Mitigación:
+    - Actualizaciones periódicas de dependencias y uso de herramientas como OWASP Dependency-Check para auditorías.
 
 ## 6.​ Requisitos no funcionales (NFR)​
 ### 6.1 Convención de numeración (p. ej., NFR-001, NFR-002…)​
-NFR-001
+NFR-00X
 
-### 6.2 Rendimiento y capacidad (latencia, throughput)​
-La carga de la página principal debe tardar menos de 2 segundos.
-La búsqueda de empleados debe responder en menos de 1 segundo.
-El sistema debe manejar al menos 100 usuarios simultáneos sin caerse.
+### 6.2 Rendimiento y capacidad (latencia, throughput)​ (NFR-001)
+- Métrica: Tiempo máximo de respuesta para operaciones críticas (ej.: inicio de sesión, carga de transacciones).
+- Umbral: ≤ 2 segundos en el 95% de los casos.
+- Método de verificación: Pruebas de carga con herramientas como JMeter o LoadRunner, simulando 100 usuarios concurrentes.
+- Vinculado a: HU-001 (Inicio de sesión), ADR-002 (Selección de API para conexión bancaria).
 
-### 6.3 Seguridad (authZ/authN, cifrado, logs)​
-OAUTH2.0
-Hash encrypt
+### 6.3 Seguridad (authZ/authN, cifrado, logs)​ (NFR-002)
+- Verificación: Pruebas de autenticación OAuth2 en entorno de prueba.
+- Ubral: 100% de éxito en pruebas de acceso autorizado.
+- Método de verificación: Uso de herramientas estándar de Java (javax.security) y logging con SLF4J.
+- Vinculado a: HU-002 (Gestión de cuentas), ADR-001 (Implementación de OAuth 2.0).
 
-### 6.4 Accesibilidad y UX (pautas mínimas)​
+### 6.4 Accesibilidad y UX (pautas mínimas)​ (NFR-003)
+- Verificación: Pruebas de contrastes cromáticos y navegación táctil en dispositivos móviles (Java ME).
+- Umbral: 95% de cumplimiento con WCAG 2.1.
+- Método de verificación: Herramientas de validación como AXE para JavaFX y Android Accessibility Suite.
 
+### 6.5 Calidad del código y mantenibilidad (estándares, lint, pruebas)​ (NFR-004)
+- Métrica: Cobertura de pruebas unitarias y de integración.
+- Umbral: ≥ 80% cobertura de código crítico.
+- Método de verificación: Informes de SonarQube o similar, revisados por el equipo técnico.
 
-
-### 6.5 Calidad del código y mantenibilidad (estándares, lint, pruebas)​
-SonarQube, Junit, ESLint,...
-
-### 6.6 Observabilidad (logs, métricas)​
-Grafana, Opentelemetry, Prometheus,...
+### 6.6 Observabilidad (logs, métricas)​ (NFR-004)
+- Métrica: Tiempo máximo para detectar errores críticos en logs.
+- Umbral: ≤ 5 minutos desde la ocurrencia del error.
+- Método de verificación: Monitoreo en tiempo real con herramientas como Prometheus/Grafana.
+- Vinculado a: ADR-002 (Selección de API para conexión bancaria).
 
 ### 6.7 Verificación de NFR (métricas y cómo medirlas)​
-Test en ejecucion de dichos requisitos no funcionales 
+Declaradas en cada NFR
 
 ## 7.​ Prototipo Figma y Anexos​
 ### 7.1 Prototipo navegable (lista de pantallas/flows y estados)​
