@@ -156,7 +156,6 @@ Then debe mostrarse un mensaje indicando que aún no hay información para gener
         - Autenticación por contraseña tradicional (riesgo de phishing).
         - SMS-based 2FA (dependencia de redes móviles y latencia).
     - Consecuencias: Mejora en la seguridad, pero requerimiento de integración con proveedores de OAuth (ej.: Google, Apple).
-    - Fecha/Estado: Aprobada el 15/09/2025 – En desarrollo.
 2. ADR-002: Selección de API para conexión bancaria
     - Contexto: Necesidad de conectar con múltiples entidades bancarias.
     - Decisión: Usar una API estándar RESTful con soporte para Open Banking (PSD2).
@@ -164,7 +163,6 @@ Then debe mostrarse un mensaje indicando que aún no hay información para gener
         - Integración directa por FTP/SFTP (menos escalable y seguro).
         - Uso de Webhooks personalizados (complejidad en gestión de eventos).
     - Consecuencias: Mayor compatibilidad con bancos europeos, pero dependencia de cumplimiento normativo.
-    - Fecha/Estado: Aprobada el 20/09/2025 – En revisión técnica.
 
 ### 5.3. Integraciones, datos y dependencias
 - Integraciones externas
