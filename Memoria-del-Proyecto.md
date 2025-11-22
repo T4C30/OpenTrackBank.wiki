@@ -195,29 +195,35 @@ Riesgo 1: Cambios en las APIs bancarias o normativas legales
 - Mitigación:
     - Usar versiones compatibles de las APIs y mantener actualizaciones regulares.
     - Implementar mecanismos de fallback (ej.: notificación al usuario si una API falla).
+
 Riesgo 2: Seguridad en la gestión de datos sensibles
 - Impacto: Exposición de credenciales o transacciones por fallos de autenticación/criptografía.
 - Mitigación:
     - Encriptar datos en tránsito (TLS 1.3) y en reposo (AES-256).
     - Validar estrictamente las autorizaciones (RBAC) y realizar auditorías de seguridad periódicas.
+
 Riesgo 3: Rendimiento bajo carga alta
 - Impacto: Latencia excesiva al cargar transacciones o generar reportes.
 - Mitigación:
     - Implementar caché en memoria (Redis) para datos frecuentes (ej.: saldos).
     - Usar escalabilidad horizontal en el backend (microservicios + Kubernetes).
+
 Riesgo 4: Dependencia de terceros obsoletas
 - Impacto: Fallo en librerías críticas (ej.: OAuth, exportación a Excel).
 - Mitigación:
     - Monitorear actualizaciones de dependencias (ej.: Dependabot en GitHub).
     - Mantener código compatible con múltiples versiones de bibliotecas.
+
 Riesgo 5: Diferencias de rendimiento entre JavaFX (escritorio) y Android SDK (móvil).
 - Impacto: La app no funciona enficienteme en las versiones de escritorio y móvil.
 - Mitigación:
     - Optimización del código para cada plataforma y pruebas en dispositivos reales.
+
 Riesgo 6: Complejidad al compartir lógica de negocio entre desktop y móvil debido a diferencias en APIs nativas.
 - Impacto: Lógica compleja o spaguetti.
 - Mitigación:
     - Modularización del código con capas compartidas (ej.: JavaBeans) y adaptadores específicos por plataforma.
+
 Riesgo 7: Vulnerabilidades de seguridad en bibliotecas Java.
 - Impacto: Datos sensibles expuestos a atacantes.
 - Mitigación:
