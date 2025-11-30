@@ -326,6 +326,9 @@ Declaradas en cada NFR
   * [Imagenes](google.es)
 
 ### 8.3.2 KPIs iniciales (aceptación HU, defectos, lead time)​
+* Aceptacion HU: Imprescindibles (90% completado) e Importante (65% completado) 
+* Defectos: Dependecias de API o nulo uso de estas.
+* Tiempo estimado de entrega: 2 meses.
 
 ### 8.3.3 Enlaces y referencia de artefactos (repo, tablero, ADR, NFR)​
 
