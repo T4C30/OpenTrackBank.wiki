@@ -309,6 +309,93 @@ Declaradas en cada NFR
 
 ### 7.2 Guía de diseño (tokens: color, tipografía, espaciado; componentes y variantes)
 
+1. Color  
+   - Primario: #0056b3 (Azul corporativo para botones, enlaces y acciones principales).  
+   - Secundario: #6c757d (Grises neutros para textos secundarios y bordes).  
+   - Terciario: #ff6b6b (Rojo para alertas, errores o acciones críticas).  
+   - Fondo: #f8f9fa (Blanco suave para pantallas principales).  
+   - Texto: #212529 (Negro oscuro para contraste óptimo en fondos claros).  
+   - Acciones secundarias: #007bff (Azul claro para botones de secundaria o enlaces).  
+   - Estado: #28a745 (Verde para confirmaciones, éxito o estados positivos).
+
+2. Tipografía  
+   - Titulares (h1–h6): Inter, 700 (Bold), 24px–16px.  
+   - Cuerpo principal: Inter, 400 (Regular), 16px.  
+   - Textos secundarios: Inter, 400 (Regular), 14px.  
+   - Botones: Inter, 500 (Medium), 16px.  
+   - Cabeza de formulario: Inter, 600 (SemiBold), 18px.  
+   - Etiquetas: Inter, 500 (Medium), 14px.  
+   - Notas/aviso: Inter, 400 (Regular), 12px, color #6c757d.
+
+3. Espaciado  
+   - Margen interior de pantallas: 16px (padding horizontal).  
+   - Margen superior/inferior de secciones: 24px.  
+   - Espaciado entre elementos: 8px–16px según jerarquía.  
+   - Separadores: 1px, #e9ecef.  
+   - Botones: 12px de alto, 16px de ancho mínimo.  
+   - Listas: 16px de separación vertical entre elementos.  
+   - Formularios: 12px de padding interno en campos.
+
+4. Componentes  
+   - Botón:  
+     - Estándar: fondo #0056b3, texto #ffffff, borde 0px, redondeado 8px.  
+     - Secundario: fondo #007bff, texto #ffffff, borde 0px, redondeado 8px.  
+     - Disponible: fondo #28a745, texto #ffffff, borde 0px, redondeado 8px.  
+     - Desactivado: fondo #e9ecef, texto #6c757d, borde 0px, redondeado 8px.  
+   - Input:  
+     - Campo de texto: borde 1px #ced4da, fondo #ffffff, padding 12px, redondeado 8px.  
+     - Campo de contraseña: igual al anterior, con icono de ojo al lado.  
+     - Checkbox: fondo transparente, borde 1px #ced4da, check en #0056b3.  
+     - Selector de fecha: fondo #ffffff, borde 1px #ced4da, redondeado 8px, icono de calendario.  
+     - Desplegable: fondo #ffffff, borde 1px #ced4da, redondeado 8px, flecha hacia abajo en #6c757d.  
+     - Radio button: círculo 12px, borde 1px #ced4da, fondo #ffffff, marca en #0056b3.  
+   - Menú:  
+     - Fondo #ffffff, borde 1px #ced4da, redondeado 8px, íconos en #6c757d.  
+     - Íconos: tamaño 24px, color #6c757d, hover: #0056b3.  
+     - Texto: 16px, #212529.  
+   - Alerta:  
+     - Error: fondo #f8d7da, borde 1px #f5c6cb, texto #721c24, icono de × en #721c24.  
+     - Éxito: fondo #d4edda, borde 1px #c3e6cb, texto #155724, icono de ✓ en #155724.  
+     - Advertencia: fondo #fff3cd, borde 1px #ffeaa7, texto #856404, icono de ! en #856404.  
+   - Pantalla de carga:  
+     - Fondo #f8f9fa, spinner en #0056b3, texto “Cargando…” en #6c757d.  
+   - Footer:  
+     - Fondo #f8f9fa, texto #6c757d, alineación centro, padding 16px, borde superior 1px #e9ecef.  
+     - Enlaces: color #0056b3, hover: #007bff.
+
+5. Variantes  
+   - Dark Mode:  
+     - Fondo: #121212.  
+     - Texto: #ffffff.  
+     - Botones: fondo #0056b3, texto #ffffff.  
+     - Inputs: fondo #222222, borde #444444, texto #ffffff.  
+     - Alertas: fondo #222222, texto #ffffff, borde #444444.  
+     - Iconos: #ffffff.  
+   - Mobile-First:  
+     - Botones: alto 48px, ancho 100%, redondeado 8px.  
+     - Inputs: alto 48px, redondeado 8px.  
+     - Menú: vertical, iconos 24px.  
+     - Espaciado: 8px–16px en pantallas pequeñas.  
+   - Acciones rápidas:  
+     - Botón de acción: fondo #ff6b6b, texto #ffffff, tamaño 24px, redondeado 8px.  
+     - Acciones secundarias: fondo #007bff, texto #ffffff, tamaño 20px, redondeado 8px.  
+     - Acciones desactivadas: fondo #e9ecef, texto #6c757d, tamaño 16px, redondeado 8px.  
+   - Filtros avanzados:  
+     - Fondo: #ffffff.  
+     - Texto: #212529.  
+     - Botón de filtrado: fondo #0056b3, texto #ffffff, borde 1px #0056b3, redondeado 8px.  
+     - Filtros: selector de texto, botón de aplicar, color #007bff.  
+   - Descarga:  
+     - Botón: fondo #0056b3, texto #ffffff, borde 1px #0056b3, redondeado 8px.  
+     - Iconos de descarga: tamaño 24px, color #0056b3.  
+     - Formato: selector de texto, opciones: PDF, Excel, CSV, DOCX.  
+     - Texto: “Selecciona formato” en #6c757d, “Descargar” en #0056b3.  
+   - Presupuesto:  
+     - Gráficos: fondo #ffffff, texto #212529, líneas en #0056b3.  
+     - Tabla: fondo #ffffff, borde 1px #ced4da, texto #212529.  
+     - Botón de guardar: fondo #0056b3, texto #ffffff, borde 1px #0056b3, redondeado 8px.  
+     - Nota: fondo #f8f9fa, texto #6c757d, borde 1px #e9ecef.
+
 ## 8.​ Anexos​
 
 ### 8.3.1 Plan de pruebas, trazabilidad y evidencias (capturas, vídeos, enlaces)​
