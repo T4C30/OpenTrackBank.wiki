@@ -405,14 +405,33 @@ Declaradas en cada NFR
     **HU-015**
 
 * Criterios de aceptación:
+1
+Given que el usuario está en el menú de ajustes,  
 
-    Recorrer hasta el menu y recibir el feedback a partir de la señal de la API y su respuesta.
+When selecciona "Estado de la conexión",  
+
+Then debe mostrar un mensaje indicando si la API está conectada o desconectada.
+
+
+2
+Given que el usuario intenta realizar una accion mientras la API está desconectada,
+
+When ingresa a la pantalla de transacciones,
+
+Then debe bloquear las operaciones y mostrar un aviso de conexión perdida.
+
+3
+Given que el usuario intenta realizar una accion mientras la API está desconectada,
+
+When ingresa a la pantalla de transacciones,
+
+Then debe bloquear las operaciones y mostrar un aviso de conexión perdida.
 
 * Videos/Imagenes:
   * [Videos](google.es)
   * [Imagenes](google.es)
 
-### 8.3.2 KPIs iniciales (aceptación HU, defectos, lead time)​
+### 8.3.2 KPIs iniciales (aceptación HU, defectos, lead time)​ (REGISTRO DE ACCIONES, LOGROS, COMPLECCION)
 * Aceptacion HU: Imprescindibles (90% completado) e Importante (65% completado) 
 * Defectos: Dependecias de API o nulo uso de estas.
 * Tiempo estimado de entrega: 2 meses.
@@ -423,5 +442,3 @@ Declaradas en cada NFR
 * [Tablero](https://trello.com/b/RRA34lGF/pidam2b-taulyd-opentrackbank)
 * [ADR](#5-arquitectura)
 * [NFR](#6-requisitos-no-funcionales-nfr)
-
-### 8.3.4 Changelog de E1 (tabla de cambios relevantes)
