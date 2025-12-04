@@ -1,4 +1,7 @@
-# Memoria del Proyecto
+---
+title: Memoria del Proyecto
+author: Santiago Sánchez Delgado
+---
 
 ## 1 Datos esenciales
 
